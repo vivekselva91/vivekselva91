@@ -4,7 +4,7 @@ TPM by day, agent architect by night. TPM with 12 years leading NPI sensing, pow
 Building AI-powered workflows, automating execution, and turning complex programs into scalable systems.
 I take sensor and imaging hardware from first build to volume ramp.
 
-Managed $20M+ portfolios and $10M+ equipment investments across 6 global programs, delivering 98.5% first-pass yield and an 8% yield improvement through cross-functional hardware, optics, software and manufacturing execution.
+Managed $80M+ portfolios and $10M+ equipment investments across 6 global programs, delivering 97% FPY and an 8% yield improvement through cross-functional hardware, software and manufacturing execution.
 
 
 ## Featured Projects
