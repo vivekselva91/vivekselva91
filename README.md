@@ -18,8 +18,11 @@ Managed $80M+ portfolios and $10M+ equipment investments across 6 global program
 ## What I'm Currently Building
 
 • Proof Chain · Cryptographic execution logger that signs every AI agent action, diff, and shell command into an immutable local audit trail.
+
 • Silicon Probe · Hardware telemetry and register inspector that detects unauthorized firmware writes, SMM hooks, and DMA anomalies in real time.
+
 • Ghost Shell · Zero-footprint terminal environment that runs sensitive workflows entirely in encrypted RAM with automatic panic wipe triggers.
+
 • Audit Pulse · Automated dependency and binary verifier that scans local builds for supply-chain tampering, hidden network callbacks, and unsigned blobs.
 
 ---
